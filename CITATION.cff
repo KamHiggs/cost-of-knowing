@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you discuss this research software, please cite this version."
+authors:
+  - family-names: "Higgs"
+    given-names: "Kamden"
+    affiliation: "Higgs AI"
+title: "The cost of knowing more"
+version: "0.1.0"
+type: software
+repository-code: "https://github.com/KamHiggs/cost-of-knowing"

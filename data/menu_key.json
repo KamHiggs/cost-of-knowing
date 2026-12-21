@@ -1,0 +1,344 @@
+[
+  {
+    "id": "M01",
+    "winner": "B",
+    "worst_regret": "6",
+    "margin": "6",
+    "plans": {
+      "A": {
+        "regret": "12",
+        "witness_s": "0.2",
+        "against": "B",
+        "strictly_cheapest_at": "769/1280"
+      },
+      "B": {
+        "regret": "6",
+        "witness_s": "0.8",
+        "against": "A",
+        "strictly_cheapest_at": "1/5"
+      }
+    },
+    "endpoint_only": [
+      "B"
+    ],
+    "midpoint_only": [
+      "B"
+    ]
+  },
+  {
+    "id": "M02",
+    "winner": "B",
+    "worst_regret": "7",
+    "margin": "3.888543819998318",
+    "plans": {
+      "A": {
+        "regret": "10.888543819998318",
+        "witness_s": "0.447213595499958",
+        "against": "B",
+        "strictly_cheapest_at": "0"
+      },
+      "B": {
+        "regret": "7",
+        "witness_s": "0",
+        "against": "A",
+        "strictly_cheapest_at": "123/1024"
+      }
+    },
+    "endpoint_only": [
+      "A"
+    ],
+    "midpoint_only": [
+      "B"
+    ]
+  },
+  {
+    "id": "M03",
+    "winner": "A",
+    "worst_regret": "6",
+    "margin": "4",
+    "plans": {
+      "A": {
+        "regret": "6",
+        "witness_s": "0.6",
+        "against": "B",
+        "strictly_cheapest_at": "1/5"
+      },
+      "B": {
+        "regret": "10",
+        "witness_s": "0.2",
+        "against": "A",
+        "strictly_cheapest_at": "457/1280"
+      }
+    },
+    "endpoint_only": [
+      "A"
+    ],
+    "midpoint_only": [
+      "B"
+    ]
+  },
+  {
+    "id": "M04",
+    "winner": "A",
+    "worst_regret": "8",
+    "margin": "2.426972774367195",
+    "plans": {
+      "A": {
+        "regret": "8",
+        "witness_s": "0.8",
+        "against": "B",
+        "strictly_cheapest_at": "11/160"
+      },
+      "B": {
+        "regret": "14.05",
+        "witness_s": "0.275",
+        "against": "A",
+        "strictly_cheapest_at": "223/320"
+      },
+      "C": {
+        "regret": "10.426972774367195",
+        "witness_s": "0.457737708217063",
+        "against": "A",
+        "strictly_cheapest_at": "0"
+      }
+    },
+    "endpoint_only": [
+      "C"
+    ],
+    "midpoint_only": [
+      "A"
+    ]
+  },
+  {
+    "id": "M05",
+    "winner": "A",
+    "worst_regret": "17",
+    "margin": "11",
+    "plans": {
+      "A": {
+        "regret": "17",
+        "witness_s": "1",
+        "against": "B",
+        "strictly_cheapest_at": "25/64"
+      },
+      "B": {
+        "regret": "32",
+        "witness_s": "0",
+        "against": "C",
+        "strictly_cheapest_at": "113/128"
+      },
+      "C": {
+        "regret": "28",
+        "witness_s": "1",
+        "against": "B",
+        "strictly_cheapest_at": "0"
+      }
+    },
+    "endpoint_only": [
+      "A"
+    ],
+    "midpoint_only": [
+      "A"
+    ]
+  },
+  {
+    "id": "M06",
+    "winner": "B",
+    "worst_regret": "2.48",
+    "margin": "0.7934375",
+    "plans": {
+      "A": {
+        "regret": "3.2734375",
+        "witness_s": "0.125",
+        "against": "B",
+        "strictly_cheapest_at": "89/256"
+      },
+      "B": {
+        "regret": "2.48",
+        "witness_s": "0.6",
+        "against": "A",
+        "strictly_cheapest_at": "1/8"
+      }
+    },
+    "endpoint_only": [
+      "B"
+    ],
+    "midpoint_only": [
+      "A"
+    ]
+  },
+  {
+    "id": "M07",
+    "winner": "A",
+    "worst_regret": "4.65625",
+    "margin": "2.875",
+    "plans": {
+      "A": {
+        "regret": "4.65625",
+        "witness_s": "0.75",
+        "against": "B",
+        "strictly_cheapest_at": "1/4"
+      },
+      "B": {
+        "regret": "7.53125",
+        "witness_s": "0.25",
+        "against": "A",
+        "strictly_cheapest_at": "165/256"
+      }
+    },
+    "endpoint_only": [
+      "A"
+    ],
+    "midpoint_only": [
+      "A"
+    ]
+  },
+  {
+    "id": "M08",
+    "winner": "B",
+    "worst_regret": "11",
+    "margin": "3",
+    "plans": {
+      "A": {
+        "regret": "14",
+        "witness_s": "0.4",
+        "against": "B",
+        "strictly_cheapest_at": "31/40"
+      },
+      "B": {
+        "regret": "11",
+        "witness_s": "0.9",
+        "against": "A",
+        "strictly_cheapest_at": "1/10"
+      }
+    },
+    "endpoint_only": [
+      "A"
+    ],
+    "midpoint_only": [
+      "B"
+    ]
+  },
+  {
+    "id": "M09",
+    "winner": "C",
+    "worst_regret": "38",
+    "margin": "14.4",
+    "plans": {
+      "A": {
+        "regret": "57.232",
+        "witness_s": "0.2",
+        "against": "C",
+        "strictly_cheapest_at": "77/80"
+      },
+      "B": {
+        "regret": "52.4",
+        "witness_s": "0.2",
+        "against": "C",
+        "strictly_cheapest_at": "253/320"
+      },
+      "C": {
+        "regret": "38",
+        "witness_s": "1",
+        "against": "A",
+        "strictly_cheapest_at": "1/5"
+      }
+    },
+    "endpoint_only": [
+      "C"
+    ],
+    "midpoint_only": [
+      "C"
+    ]
+  },
+  {
+    "id": "M10",
+    "winner": "A",
+    "worst_regret": "10.3140625",
+    "margin": "1.128589363295482",
+    "plans": {
+      "A": {
+        "regret": "10.3140625",
+        "witness_s": "0.825",
+        "against": "B",
+        "strictly_cheapest_at": "4591/10240"
+      },
+      "B": {
+        "regret": "11.442651863295482",
+        "witness_s": "0.258198889747161",
+        "against": "C",
+        "strictly_cheapest_at": "7201/10240"
+      },
+      "C": {
+        "regret": "31.6515625",
+        "witness_s": "0.825",
+        "against": "B",
+        "strictly_cheapest_at": "1/10"
+      }
+    },
+    "endpoint_only": [
+      "B"
+    ],
+    "midpoint_only": [
+      "A"
+    ]
+  },
+  {
+    "id": "M11",
+    "winner": "A",
+    "worst_regret": "15.5",
+    "margin": "9",
+    "plans": {
+      "A": {
+        "regret": "15.5",
+        "witness_s": "0.1",
+        "against": "B",
+        "strictly_cheapest_at": "91/160"
+      },
+      "B": {
+        "regret": "24.5",
+        "witness_s": "0.9",
+        "against": "A",
+        "strictly_cheapest_at": "1/10"
+      }
+    },
+    "endpoint_only": [
+      "A"
+    ],
+    "midpoint_only": [
+      "B"
+    ]
+  },
+  {
+    "id": "M12",
+    "winner": "C",
+    "worst_regret": "14",
+    "margin": "3.59",
+    "plans": {
+      "A": {
+        "regret": "17.59",
+        "witness_s": "0.95",
+        "against": "C",
+        "strictly_cheapest_at": "857/2560"
+      },
+      "B": {
+        "regret": "54.59",
+        "witness_s": "0.95",
+        "against": "C",
+        "strictly_cheapest_at": "1/4"
+      },
+      "C": {
+        "regret": "14",
+        "witness_s": "0.5",
+        "against": "A",
+        "strictly_cheapest_at": "1041/1280"
+      }
+    },
+    "endpoint_only": [
+      "C"
+    ],
+    "midpoint_only": [
+      "A"
+    ]
+  }
+]

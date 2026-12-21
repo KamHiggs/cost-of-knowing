@@ -1,0 +1,53 @@
+{
+  "Gemma": {
+    "alone": {
+      "choices": 5,
+      "joint": 0,
+      "invalid": 0
+    },
+    "method": {
+      "choices": 4,
+      "joint": 0,
+      "invalid": 0
+    },
+    "table": {
+      "choices": 12,
+      "joint": 12,
+      "invalid": 0
+    }
+  },
+  "GPT": {
+    "alone": {
+      "choices": 12,
+      "joint": 12,
+      "invalid": 0
+    },
+    "method": {
+      "choices": 12,
+      "joint": 12,
+      "invalid": 0
+    },
+    "table": {
+      "choices": 12,
+      "joint": 12,
+      "invalid": 0
+    }
+  },
+  "Gemini": {
+    "alone": {
+      "choices": 12,
+      "joint": 12,
+      "invalid": 0
+    },
+    "method": {
+      "choices": 12,
+      "joint": 12,
+      "invalid": 0
+    },
+    "table": {
+      "choices": 12,
+      "joint": 12,
+      "invalid": 0
+    }
+  }
+}
